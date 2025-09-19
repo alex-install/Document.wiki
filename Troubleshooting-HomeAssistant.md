@@ -1,11 +1,11 @@
 # Troubleshooting Casse Sonos - Musica Non Si Avvia
 
 ## 📋 Problema
-Controllare che la cassa sia accesa. Se Music Assistant la rileva correttamente, ma la musica non si avvia può essere utile far uscire la cassa dal gruppo sincronizzato e reinserirla.
+Music assistant rileva la cassa ma non riproduce la musica sulla singola cassa. 
 
 ## ✅ Soluzione
 
-### Procedura per reset gruppo Sonos
+### Resettare la singola cassa
 
 1. Accedere a **MUSIC ASSISTANT** da [http://192.168.16.11:8095/#/home](http://192.168.16.11:8095/#/home)
 2. Cliccare su **Impostazioni** (simbolo ingranaggio ⚙️)
