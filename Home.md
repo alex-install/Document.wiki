@@ -11,3 +11,4 @@
 - [Rete](./Troubleshooting-Rete)
 - [Server](./Troubleshooting-Server)
 - [Applicazioni](./Troubleshooting-Applicazioni)
+- [HomeAssistant](./Troubleshooting-HomeAssistant)
