@@ -1,4 +1,4 @@
-- [Cassa Sono](./HomeAssistant-Cassa)
+- [Sonos](./HomeAssistant-Cassa)
 
 # Troubleshooting Casse Sonos - Musica Non Si Avvia
 
