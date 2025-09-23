@@ -30,7 +30,7 @@ Il problema si verifica quando l'**app Sonos ufficiale è aperta contemporaneame
 ## ✅ Soluzione
 
 ### Soluzione immediata
-**Chiudere completamente l'app Sonos** prima di utilizzare Music Assistant.
+**Chiudere completamente l'app Sonos** prima di utilizzare Music Assistant - Sul notebook di greta.
 
 ### Verifica della risoluzione
 1. Chiudi l'app Sonos su tutti i dispositivi (smartphone, tablet, computer)
