@@ -1,6 +1,6 @@
 # Music Assistant - Errore "Adjusting group members is not allowed"
 
-> **Navigazione**: [[Home]] → [[HomeAssistant Troubleshooting]] → **Music Assistant - Sonos Group Fix**
+> **Navigazione**: [[Home]] → [[HomeAssistant]] → **Music Assistant - Sonos Group Fix**
 
 ## Descrizione del problema
 
