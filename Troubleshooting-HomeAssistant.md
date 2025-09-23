@@ -1,2 +1,2 @@
-- [Sonos]
+- [MusicAssistant](./MusicAssisant)
 
