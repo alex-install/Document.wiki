@@ -13,7 +13,6 @@ music_assistant_models.errors.PlayerCommandFailed: Adjusting group members is no
 ## Sintomi
 
 - ❌ Impossibilità di riprodurre musica sui dispositivi Sonos
-- ❌ Errori di "UnsupportedFeaturedException" nei log
 - ❌ Comandi di play che falliscono con errori di grouping
 - ❌ Dispositivi Sonos che sembrano non rispondere ai comandi
 
