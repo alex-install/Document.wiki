@@ -1,2 +1,2 @@
-- [Sonos](./HomeAssistant-Cassa)
+- [Sonos]
 
